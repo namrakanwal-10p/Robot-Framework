@@ -1,0 +1,55 @@
+
+[BUG REPORT]
+- Feature       : Alert Validation
+- URL           : Not provided
+- Severity      : Medium
+- Timestamp     : 2025-07-18 01:38:11
+- Expected Text : You clicked af button
+- Actual Text   : You clicked a button
+- Status        : ❌ Mismatch Detected
+
+------------------------------------------------------------
+
+[BUG REPORT]
+- Feature       : Alert Validation
+- URL           : https://demoqa.com/alerts
+- Severity      : Medium
+- Timestamp     : 2025-07-18 01:42:11
+- Expected Text : You clicked au button
+- Actual Text   : You clicked a button
+- Status        : ❌ Mismatch Detected
+
+------------------------------------------------------------
+
+[BUG REPORT]
+- Feature       : Alert Validation
+- URL           : https://demoqa.com/alerts
+- Severity      : Medium
+- Timestamp     : 2025-07-18 16:31:55
+- Expected Text : You clicked aa button
+- Actual Text   : You clicked a button
+- Status        : ❌ Mismatch Detected
+
+------------------------------------------------------------
+
+[BUG REPORT]
+- Feature       : Alert Validation
+- URL           : https://demoqa.com/alerts
+- Severity      : Medium
+- Timestamp     : 2025-07-18 16:38:00
+- Expected Text : You clicked aa button
+- Actual Text   : You clicked a button
+- Status        : ❌ Mismatch Detected
+
+------------------------------------------------------------
+
+[BUG REPORT]
+- Feature       : Alert Validation
+- URL           : https://engrnamra.atlassian.net/jira/software/projects/CCS/boards/1
+- Severity      : Medium
+- Timestamp     : 2025-08-28 17:05:50
+- Expected Text : You clicked ar button
+- Actual Text   : You clicked a button
+- Status        : ❌ Mismatch Detected
+
+------------------------------------------------------------
