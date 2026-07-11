@@ -1,3 +1,19 @@
+# Project Overview
+
+-Tech Stack
+
+-Features
+
+-Folder Structure
+
+-Installation
+
+-How to Run
+
+-Test Reports
+
+-Screenshots
+
 # Robot Framework Project
 
 This is a sample Robot Framework project demonstrating how to create and execute test cases using Robot Framework.
@@ -48,7 +64,7 @@ pip install -r requirement.txt
 
 Check your chrome webdriver version and download it using chrome
 
-Pararell automation:
+Parallel automation:
 pabot --processes 2 .\TestCases\*.robot
 ## License
 
